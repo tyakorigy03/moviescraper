@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T07:54:40.926Z",
+  "updatedAt": "2026-11-28T20:10:11.780Z",
   "signals": {
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
       "hot": 10,
@@ -51,23 +51,23 @@
       "show": "the odyssey",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/762e0be9-8de2-4dbe-a363-f4b3e5dc03ea": {
-      "hot": 7.6,
-      "points": 5.5,
-      "sources": [
-        "reba-trending#5"
-      ],
-      "show": "ready or not 2 here i come",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/cfbfe140-54d7-424f-88a0-1c90446f4fd1": {
-      "hot": 9.3,
-      "points": 10.1,
+      "hot": 9.4,
+      "points": 11,
       "sources": [
-        "reba-trending#6",
+        "reba-trending#5",
         "reba-new#5"
       ],
       "show": "senior high",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/762e0be9-8de2-4dbe-a363-f4b3e5dc03ea": {
+      "hot": 7.2,
+      "points": 4.6,
+      "sources": [
+        "reba-trending#6"
+      ],
+      "show": "ready or not 2 here i come",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
