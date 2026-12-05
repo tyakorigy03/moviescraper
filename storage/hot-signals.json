@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T20:54:40.186Z",
+  "updatedAt": "2026-12-05T07:53:44.912Z",
   "signals": {
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 10,
@@ -62,33 +62,34 @@
       "show": "leave the world behind",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/b659b440-a2cd-4fb6-a9c4-e38f30f7226b": {
-      "hot": 9.4,
-      "points": 10.1,
+    "https://www.rebamovie.com/movie/e3b066d4-b30d-4a0c-a0ad-66459aebe8e3": {
+      "hot": 9.9,
+      "points": 13.7,
       "sources": [
         "reba-trending#7",
-        "reba-popular#4"
+        "reba-new#0"
       ],
-      "show": "rugal",
+      "show": "drishyam a",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
+    "https://www.rebamovie.com/movie/b659b440-a2cd-4fb6-a9c4-e38f30f7226b": {
       "hot": 9.1,
       "points": 8.3,
       "sources": [
         "reba-trending#8",
         "reba-popular#5"
       ],
-      "show": "the bucket list",
+      "show": "rugal",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/15fc4843-eecd-4de9-a8f1-3baf5e3d6853": {
-      "hot": 6,
-      "points": 1.9,
+    "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
+      "hot": 9.2,
+      "points": 8.3,
       "sources": [
-        "reba-trending#9"
+        "reba-trending#9",
+        "reba-popular#4"
       ],
-      "show": "velvet",
+      "show": "the bucket list",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/c079b9b1-b5d2-49ed-aa2f-9e4e4bcfb768": {
@@ -164,10 +165,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/b971c067-bea5-493e-a47c-31105fe97710": {
-      "hot": 6.8,
-      "points": 3.7,
+      "hot": 7.2,
+      "points": 4.6,
       "sources": [
-        "reba-popular#7"
+        "reba-popular#6"
       ],
       "show": "heart of the beast",
       "match": "narrator"
