@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T07:53:44.912Z",
+  "updatedAt": "2026-12-05T20:34:27.657Z",
   "signals": {
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 10,
@@ -14,161 +14,151 @@
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
       "hot": 10,
-      "points": 19.1,
+      "points": 18.2,
       "sources": [
-        "reba-trending#1",
+        "reba-trending#2",
         "reba-popular#0"
       ],
       "show": "lupin",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
-      "hot": 9.8,
-      "points": 15.5,
+      "hot": 9.7,
+      "points": 14.6,
       "sources": [
-        "reba-trending#2",
+        "reba-trending#3",
         "reba-popular#3"
       ],
       "show": "friends sex and games",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 9.4,
-      "points": 9.2,
+      "hot": 9.2,
+      "points": 8.3,
       "sources": [
-        "reba-trending#3",
+        "reba-trending#4",
         "reba-popular#9"
       ],
       "show": "shadow punisher",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 9.8,
-      "points": 14.6,
+      "hot": 9.7,
+      "points": 13.7,
       "sources": [
-        "reba-trending#4",
+        "reba-trending#5",
         "reba-popular#2"
       ],
       "show": "the royal gambler",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/45a70b2a-3e77-4bbc-b4d2-3d5c6e3c1964": {
-      "hot": 9.7,
-      "points": 12.8,
+    "https://www.rebamovie.com/movie/9d4082ba-f57a-469f-b098-40c8c978a665": {
+      "hot": 9.9,
+      "points": 14.6,
       "sources": [
         "reba-trending#6",
-        "reba-new#2"
+        "reba-new#0"
+      ],
+      "show": "drishyam 2 the conclusion",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/45a70b2a-3e77-4bbc-b4d2-3d5c6e3c1964": {
+      "hot": 9.4,
+      "points": 10.1,
+      "sources": [
+        "reba-trending#8",
+        "reba-new#3"
       ],
       "show": "leave the world behind",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/e3b066d4-b30d-4a0c-a0ad-66459aebe8e3": {
-      "hot": 9.9,
-      "points": 13.7,
-      "sources": [
-        "reba-trending#7",
-        "reba-new#0"
-      ],
-      "show": "drishyam a",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/b659b440-a2cd-4fb6-a9c4-e38f30f7226b": {
-      "hot": 9.1,
-      "points": 8.3,
+      "hot": 9,
+      "points": 7.4,
       "sources": [
-        "reba-trending#8",
+        "reba-trending#9",
         "reba-popular#5"
       ],
       "show": "rugal",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
-      "hot": 9.2,
-      "points": 8.3,
-      "sources": [
-        "reba-trending#9",
-        "reba-popular#4"
-      ],
-      "show": "the bucket list",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/c079b9b1-b5d2-49ed-aa2f-9e4e4bcfb768": {
-      "hot": 9.2,
-      "points": 9.1,
+      "hot": 8.8,
+      "points": 8.2,
       "sources": [
-        "reba-new#1"
+        "reba-new#2"
       ],
       "show": "clayface",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/1d88eada-2b49-482a-8bc7-042432771018": {
-      "hot": 8.4,
-      "points": 7.3,
-      "sources": [
-        "reba-new#3"
-      ],
-      "show": "robotica",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/1de9352c-0e74-4bd6-a04a-482bc8624bac": {
       "hot": 8,
       "points": 6.4,
       "sources": [
         "reba-new#4"
       ],
-      "show": "sigma",
+      "show": "robotica",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/867aab63-4928-4e29-a757-d7302059c43c": {
+    "https://www.rebamovie.com/movie/1de9352c-0e74-4bd6-a04a-482bc8624bac": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "the magic faraway tree",
+      "show": "sigma",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/e39bd96c-5d88-4633-a7de-0ee72df35f22": {
+    "https://www.rebamovie.com/movie/867aab63-4928-4e29-a757-d7302059c43c": {
       "hot": 7.2,
       "points": 4.6,
       "sources": [
         "reba-new#6"
       ],
-      "show": "never after dark",
+      "show": "the magic faraway tree",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/fca5ee3b-fab9-4642-a8eb-05bc6d66c56c": {
+    "https://www.rebamovie.com/movie/e39bd96c-5d88-4633-a7de-0ee72df35f22": {
       "hot": 6.8,
       "points": 3.7,
       "sources": [
         "reba-new#7"
       ],
-      "show": "don t move",
+      "show": "never after dark",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/3e6de058-1c6c-436c-a599-7d8a632fc04c": {
+    "https://www.rebamovie.com/movie/fca5ee3b-fab9-4642-a8eb-05bc6d66c56c": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "forgotten island",
+      "show": "don t move",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/f8ec8568-a5db-4aca-ade0-4270daac9fc7": {
+    "https://www.rebamovie.com/movie/3e6de058-1c6c-436c-a599-7d8a632fc04c": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "ranabaali",
+      "show": "forgotten island",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
+      "hot": 8,
+      "points": 6.4,
+      "sources": [
+        "reba-popular#4"
+      ],
+      "show": "the bucket list",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/b971c067-bea5-493e-a47c-31105fe97710": {
-      "hot": 7.2,
-      "points": 4.6,
+      "hot": 6.8,
+      "points": 3.7,
       "sources": [
-        "reba-popular#6"
+        "reba-popular#7"
       ],
       "show": "heart of the beast",
       "match": "narrator"
