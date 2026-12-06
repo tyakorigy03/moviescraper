@@ -47090,5 +47090,149 @@
   {
     "message": "Failed scraping #: cleanSiteCountry is not defined",
     "timestamp": "2026-12-05T23:30:09.733Z"
+  },
+  {
+    "message": "downloadData did not mint for Friends Sex and Games - S01E04 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T00:53:14.748Z"
+  },
+  {
+    "message": "downloadData did not mint for FROM - S03E01 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T00:53:54.379Z"
+  },
+  {
+    "message": "downloadData did not mint for FROM - S03E02 — returned our own token back (strike 2/3)",
+    "timestamp": "2026-12-06T00:53:54.847Z"
+  },
+  {
+    "message": "downloadData did not mint for FROM - S03E03 — returned our own token back (strike 3/3)",
+    "timestamp": "2026-12-06T00:53:55.300Z"
+  },
+  {
+    "message": "downloadData is not minting after 3 strikes — pausing calls for 30min rather than hammering it",
+    "timestamp": "2026-12-06T00:53:55.315Z"
+  },
+  {
+    "message": "downloadData did not mint for Unthinkable — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T01:35:33.271Z"
+  },
+  {
+    "message": "downloadData did not mint for Dirty Angels — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T01:40:10.166Z"
+  },
+  {
+    "message": "downloadData did not mint for The Protege — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T01:48:31.189Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E01 (attempt 1)",
+    "timestamp": "2026-12-06T01:54:54.220Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E01 (attempt 2)",
+    "timestamp": "2026-12-06T01:54:57.974Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E01 (attempt 3)",
+    "timestamp": "2026-12-06T01:55:07.151Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E02 (attempt 1)",
+    "timestamp": "2026-12-06T01:55:14.063Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E02 (attempt 2)",
+    "timestamp": "2026-12-06T01:55:22.408Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E02 (attempt 3)",
+    "timestamp": "2026-12-06T01:55:32.286Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E03 (attempt 1)",
+    "timestamp": "2026-12-06T01:55:43.686Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E03 (attempt 2)",
+    "timestamp": "2026-12-06T01:55:56.550Z"
+  },
+  {
+    "message": "downloadData empty for High School on Sex - S02E03 (attempt 3)",
+    "timestamp": "2026-12-06T01:56:10.870Z"
+  },
+  {
+    "message": "downloadData did not mint for Hitman 2: Agent 47 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T02:00:32.686Z"
+  },
+  {
+    "message": "downloadData empty for The Hidden Truth (attempt 1)",
+    "timestamp": "2026-12-06T02:02:54.959Z"
+  },
+  {
+    "message": "downloadData empty for The Hidden Truth (attempt 2)",
+    "timestamp": "2026-12-06T02:03:00.100Z"
+  },
+  {
+    "message": "downloadData empty for The Hidden Truth (attempt 3)",
+    "timestamp": "2026-12-06T02:03:10.273Z"
+  },
+  {
+    "message": "downloadData did not mint for I Spit on Your Grave 1 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T02:03:28.179Z"
+  },
+  {
+    "message": "downloadData did not mint for 3 Idiots — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T02:09:42.905Z"
+  },
+  {
+    "message": "downloadData did not mint for Kabhi Alvida Naa Kehna — returned our own token back (strike 2/3)",
+    "timestamp": "2026-12-06T02:09:44.170Z"
+  },
+  {
+    "message": "downloadData did not mint for Badland Hunters — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T02:10:41.864Z"
+  },
+  {
+    "message": "downloadData did not mint for The Day of the Jackal - S01E01 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T02:10:48.053Z"
+  },
+  {
+    "message": "downloadData did not mint for The Day of the Jackal - S01E02 — returned our own token back (strike 2/3)",
+    "timestamp": "2026-12-06T02:10:48.610Z"
+  },
+  {
+    "message": "downloadData did not mint for The Day of the Jackal - S01E03 — returned our own token back (strike 3/3)",
+    "timestamp": "2026-12-06T02:10:49.038Z"
+  },
+  {
+    "message": "downloadData is not minting after 3 strikes — pausing calls for 30min rather than hammering it",
+    "timestamp": "2026-12-06T02:10:49.052Z"
+  },
+  {
+    "message": "downloadData empty for The Brave - S01E02 (attempt 1)",
+    "timestamp": "2026-12-06T02:43:49.635Z"
+  },
+  {
+    "message": "downloadData empty for The Brave - S01E02 (attempt 2)",
+    "timestamp": "2026-12-06T02:43:53.921Z"
+  },
+  {
+    "message": "downloadData empty for The Brave - S01E02 (attempt 3)",
+    "timestamp": "2026-12-06T02:44:03.242Z"
+  },
+  {
+    "message": "downloadData did not mint for Raayan — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-06T02:45:55.043Z"
+  },
+  {
+    "message": "downloadData empty for Goodachari: The spy (attempt 1)",
+    "timestamp": "2026-12-06T02:46:17.200Z"
+  },
+  {
+    "message": "downloadData empty for Goodachari: The spy (attempt 2)",
+    "timestamp": "2026-12-06T02:46:21.740Z"
+  },
+  {
+    "message": "downloadData empty for Goodachari: The spy (attempt 3)",
+    "timestamp": "2026-12-06T02:46:32.162Z"
   }
 ]
