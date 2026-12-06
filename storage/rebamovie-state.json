@@ -159538,9 +159538,65 @@
           "direct": true
         }
       ]
+    },
+    "dc5bc418-f8c1-4030-b365-65defe7a823a": {
+      "at": "2026-12-06T08:43:07.410Z",
+      "badge": "Filme",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "One Night Only",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_3a9d00e594ff43dbae24edc32c6b9a70/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ4M9XOMWdqTALM3wKIGzRUA_5w--tBdG3ZaguPh2A8KVvAtyh_kFlsvuFr0y3S-_KhPk6DD7vcQkkTQZ_ow6ACE%26signature%3Dr2D4CAAifw5RrwIHdCOolKQV3UvVDnE_kUfsLVu3ne4",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_3a9d00e594ff43dbae24edc32c6b9a70/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl8zYTlkMDBlNTk0ZmY0M2RiYWUyNGVkYzMyYzZiOWE3MC80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik9uZSBOaWdodCBPbmx5Lm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTY2MzI5NzcsImp0aSI6IjFkMDE4NGU2LWJmMDYtNDVlMS04ODliLTI0OGJiNzhlODY4OCIsImlhdCI6MTc5NjU0NjU3NywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.cgSfKng0b3-0wIzyarzsRUtHkP-njYZlyYhoWZu-nNU",
+          "direct": true
+        }
+      ]
+    },
+    "4e944524-e011-4680-9450-0a5e6420a810": {
+      "at": "2026-12-06T08:43:08.888Z",
+      "badge": "Filme",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "Perfect Liars",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_6483caef735244ca886ad672bce4ee2e/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ6cp9ivYRGOhHM8J5n7IIOepeU7rjbfStEE-EiNmMkih29LRhEj5K0HDg4LlGUMF6M83-qCuEXmMwQaH4VJoNGQ%26signature%3DcsbpOhudiAR7CqDe-S5Zl85oHBCzmLsnClqTZdValps",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_6483caef735244ca886ad672bce4ee2e/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl82NDgzY2FlZjczNTI0NGNhODg2YWQ2NzJiY2U0ZWUyZS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IlBlcmZlY3QgTGlhcnMubXA0IiwidHlwZSI6ImF0dGFjaG1lbnQifSwicmVkIjoiaHR0cHM6Ly93d3cucmViYW1vdmllLmNvbSIsImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NjYzMjk3OCwianRpIjoiOTE1OWRkNTUtZWUxNC00ZTc1LTkzYzEtOWVlYzE0ZTYxNTI4IiwiaWF0IjoxNzk2NTQ2NTc4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.VI7HAQTs-a-x6ZIoqhwS8qMydvjjRy-Np5pkfTT2iRc",
+          "direct": true
+        }
+      ]
+    },
+    "54ba14fe-60ce-4792-97a9-833760c958b7": {
+      "at": "2026-12-06T08:43:10.296Z",
+      "badge": "Filme",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "Ainthu Ainthu Ainthu",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_7c6c188c07f74fb984d391f5cda51c38/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQzZdBV0V8Zk2PCNYq99zjHNFwc4X2zzohDQaz9lR0HE1DBrXOIKutK4Cj41h0br5HtrLNfSimtWCFRX7ZLqLDNM%26signature%3Dh7x3rebr5GNDpPr_eKZuuv8YUzp_Miq2vQN7tBfRhtA",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_7c6c188c07f74fb984d391f5cda51c38/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl83YzZjMTg4YzA3Zjc0ZmI5ODRkMzkxZjVjZGE1MWMzOC80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkFpbnRodSBBaW50aHUgQWludGh1Lm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTY2MzI5ODAsImp0aSI6ImQ4MjZkYzA0LWZhOTEtNGFkOC1iNjhmLTNmOTQ5M2ZkMWUyOCIsImlhdCI6MTc5NjU0NjU4MCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.Tx1171rdLTtcPnMY-jbwLvC8o6x0Y04JlYLi1yfVRzI",
+          "direct": true
+        }
+      ]
+    },
+    "4412a1a5-410f-481b-afca-384daccaf27e": {
+      "at": "2026-12-06T08:43:11.801Z",
+      "badge": "Filme",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "The Kick",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b628de1156c547479198c49a141faadb/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQzL4eMh4Mq4nN48cZfgiLaa0w2X8S5LTeGWZAvJtK5xUgqPxGCnxMCWrB8mfPUVVAN9c869SDpXG85F270wN1lA%26signature%3D0gm8zRUnWecOUFtKwyic4Ho95GjfgDlwMUCwwz-U9X4",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b628de1156c547479198c49a141faadb/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iNjI4ZGUxMTU2YzU0NzQ3OTE5OGM0OWExNDFmYWFkYi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IlRoZSBLaWNrLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTY2MzI5ODEsImp0aSI6IjVjYTQyZWM4LTVkNDAtNDNiNy04YzRmLTA5MDE3MmUwNTVjYiIsImlhdCI6MTc5NjU0NjU4MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.0jhv_hu7QHlKjNnRXPsuizrPXs6B482LaBa1_Bfrjl4",
+          "direct": true
+        }
+      ]
     }
   },
-  "lastRunAt": "2026-12-06T02:48:45.626Z",
+  "lastRunAt": "2026-12-06T08:50:25.886Z",
   "lastFullScanAt": null,
   "failed": {},
   "pendingWrites": []
