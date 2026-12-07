@@ -47754,5 +47754,25 @@
   {
     "message": "Failed scraping #: cleanSiteCountry is not defined",
     "timestamp": "2026-12-07T14:07:07.332Z"
+  },
+  {
+    "message": "downloadData did not mint for Sandokan - S01E04 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-07T22:44:11.429Z"
+  },
+  {
+    "message": "downloadData did not mint for The Lord of the Rings - S01E01 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-07T22:50:28.698Z"
+  },
+  {
+    "message": "downloadData did not mint for The Lord of the Rings - S01E02 — returned our own token back (strike 2/3)",
+    "timestamp": "2026-12-07T22:50:29.210Z"
+  },
+  {
+    "message": "downloadData did not mint for The Lord of the Rings - S01E03 — returned our own token back (strike 3/3)",
+    "timestamp": "2026-12-07T22:50:29.705Z"
+  },
+  {
+    "message": "downloadData is not minting after 3 strikes — pausing calls for 30min rather than hammering it",
+    "timestamp": "2026-12-07T22:50:29.729Z"
   }
 ]
