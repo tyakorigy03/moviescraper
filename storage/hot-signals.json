@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T20:36:23.938Z",
+  "updatedAt": "2026-12-07T08:21:27.894Z",
   "signals": {
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 10,
@@ -32,40 +32,40 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
-      "hot": 9.6,
-      "points": 12.8,
+      "hot": 9.7,
+      "points": 13.7,
       "sources": [
         "reba-trending#5",
-        "reba-popular#3"
+        "reba-popular#2"
       ],
       "show": "friends sex and games",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 9.7,
-      "points": 12.8,
-      "sources": [
-        "reba-trending#6",
-        "reba-popular#2"
-      ],
-      "show": "the royal gambler",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/45a70b2a-3e77-4bbc-b4d2-3d5c6e3c1964": {
-      "hot": 6.8,
-      "points": 3.7,
+      "hot": 7.2,
+      "points": 4.6,
       "sources": [
-        "reba-trending#7"
+        "reba-trending#6"
       ],
       "show": "leave the world behind",
       "match": "narrator"
     },
+    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
+      "hot": 9.5,
+      "points": 11,
+      "sources": [
+        "reba-trending#7",
+        "reba-popular#3"
+      ],
+      "show": "the royal gambler",
+      "match": "narrator"
+    },
     "https://www.rebamovie.com/movie/b659b440-a2cd-4fb6-a9c4-e38f30f7226b": {
-      "hot": 9,
-      "points": 7.4,
+      "hot": 8.7,
+      "points": 5.6,
       "sources": [
         "reba-trending#9",
-        "reba-popular#5"
+        "reba-popular#7"
       ],
       "show": "rugal",
       "match": "narrator"
@@ -158,15 +158,6 @@
         "reba-popular#6"
       ],
       "show": "heart of the beast",
-      "match": "narrator"
-    },
-    "https://agasobanuyelive.com/paris-has-fallen-season-01-review/": {
-      "hot": 6,
-      "points": 1.9,
-      "sources": [
-        "reba-popular#9"
-      ],
-      "show": "paris has fallen",
       "match": "narrator"
     },
     "https://agasobanuyelive.com/beauty-in-black-s02-review/": {
