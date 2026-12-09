@@ -48266,5 +48266,21 @@
   {
     "message": "Failed scraping #: cleanSiteCountry is not defined",
     "timestamp": "2026-12-09T13:29:25.988Z"
+  },
+  {
+    "message": "downloadData did not mint for Blossom in Darkness - S01E04 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-09T20:35:28.502Z"
+  },
+  {
+    "message": "downloadData empty for The Beast (attempt 1)",
+    "timestamp": "2026-12-09T20:37:37.274Z"
+  },
+  {
+    "message": "downloadData empty for The Beast (attempt 2)",
+    "timestamp": "2026-12-09T20:37:42.565Z"
+  },
+  {
+    "message": "downloadData empty for The Beast (attempt 3)",
+    "timestamp": "2026-12-09T20:37:52.657Z"
   }
 ]
