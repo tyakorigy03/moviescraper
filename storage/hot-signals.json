@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T03:10:43.839Z",
+  "updatedAt": "2026-12-10T22:53:50.452Z",
   "signals": {
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
       "hot": 10,
-      "points": 23.7,
+      "points": 21,
       "sources": [
         "reba-trending#2",
-        "reba-new#0",
+        "reba-new#3",
         "reba-popular#5"
       ],
       "show": "drishyam 3 the conclusion",
@@ -52,15 +52,6 @@
       "show": "friends sex and games",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/45a70b2a-3e77-4bbc-b4d2-3d5c6e3c1964": {
-      "hot": 6.8,
-      "points": 3.7,
-      "sources": [
-        "reba-trending#7"
-      ],
-      "show": "leave the world behind",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
       "hot": 9,
       "points": 7.4,
@@ -81,66 +72,39 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/535c9bec-b617-4732-b07d-3f3b3f9cbb1f": {
-      "hot": 8.4,
-      "points": 7.3,
-      "sources": [
-        "reba-new#3"
-      ],
-      "show": "a talent for murder",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/d285f7a7-05aa-426f-a6e7-93f61b70fbd8": {
-      "hot": 8,
-      "points": 6.4,
-      "sources": [
-        "reba-new#4"
-      ],
-      "show": "blade runner",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/a62b69f7-4198-43df-a989-a14d2fb5b014": {
-      "hot": 7.6,
-      "points": 5.5,
-      "sources": [
-        "reba-new#5"
-      ],
-      "show": "sandokan",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/92885a72-3003-416b-b317-9998c98523a2": {
       "hot": 7.2,
       "points": 4.6,
       "sources": [
         "reba-new#6"
       ],
-      "show": "the body",
+      "show": "a talent for murder",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/395e5975-4e92-4848-b5de-053b6659c67f": {
+    "https://www.rebamovie.com/movie/d285f7a7-05aa-426f-a6e7-93f61b70fbd8": {
       "hot": 6.8,
       "points": 3.7,
       "sources": [
         "reba-new#7"
       ],
-      "show": "love in disguise",
+      "show": "blade runner",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/1d53e378-6662-4ad6-be62-0988e5c4d5a2": {
+    "https://www.rebamovie.com/movie/a62b69f7-4198-43df-a989-a14d2fb5b014": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "model citizen",
+      "show": "sandokan",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/dc5bc418-f8c1-4030-b365-65defe7a823a": {
+    "https://www.rebamovie.com/movie/92885a72-3003-416b-b317-9998c98523a2": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "one night only",
+      "show": "the body",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
