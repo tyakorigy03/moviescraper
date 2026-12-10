@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T11:31:46.612Z",
+  "updatedAt": "2026-12-10T03:10:43.839Z",
   "signals": {
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
       "hot": 10,
-      "points": 21.9,
+      "points": 23.7,
       "sources": [
         "reba-trending#2",
         "reba-new#0",
-        "reba-popular#7"
+        "reba-popular#5"
       ],
       "show": "drishyam 3 the conclusion",
       "match": "narrator"
@@ -33,24 +33,23 @@
       "show": "lupin",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
-      "hot": 9.5,
-      "points": 11.9,
+    "https://www.rebamovie.com/movie/b7975da1-774f-4f6c-9b77-d3fd5cd59833": {
+      "hot": 7.6,
+      "points": 5.5,
       "sources": [
-        "reba-trending#5",
+        "reba-trending#5"
+      ],
+      "show": "murder game",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
+      "hot": 9.4,
+      "points": 11,
+      "sources": [
+        "reba-trending#6",
         "reba-popular#4"
       ],
       "show": "friends sex and games",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 9.3,
-      "points": 10.1,
-      "sources": [
-        "reba-trending#6",
-        "reba-popular#5"
-      ],
-      "show": "the royal gambler",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/45a70b2a-3e77-4bbc-b4d2-3d5c6e3c1964": {
@@ -62,13 +61,14 @@
       "show": "leave the world behind",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/b7975da1-774f-4f6c-9b77-d3fd5cd59833": {
-      "hot": 6.4,
-      "points": 2.8,
+    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
+      "hot": 9,
+      "points": 7.4,
       "sources": [
-        "reba-trending#8"
+        "reba-trending#8",
+        "reba-popular#6"
       ],
-      "show": "murder game",
+      "show": "the royal gambler",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
@@ -144,10 +144,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
-      "hot": 7.2,
-      "points": 4.6,
+      "hot": 6.8,
+      "points": 3.7,
       "sources": [
-        "reba-popular#6"
+        "reba-popular#7"
       ],
       "show": "the bucket list",
       "match": "narrator"
