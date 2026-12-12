@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T15:13:36.978Z",
+  "updatedAt": "2026-12-12T09:39:15.606Z",
   "signals": {
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
-      "hot": 9.9,
-      "points": 19.2,
+      "hot": 10,
+      "points": 21,
       "sources": [
-        "reba-trending#2",
+        "reba-trending#0",
         "reba-new#6",
         "reba-popular#4"
       ],
@@ -52,24 +52,49 @@
       "show": "murder game",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 9,
-      "points": 7.4,
+    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
+      "hot": 6.8,
+      "points": 3.7,
       "sources": [
-        "reba-trending#7",
-        "reba-popular#7"
+        "reba-trending#7"
       ],
-      "show": "the royal gambler",
+      "show": "threesome",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 8.4,
-      "points": 3.8,
+    "https://www.rebamovie.com/movie/dc5bc418-f8c1-4030-b365-65defe7a823a": {
+      "hot": 6,
+      "points": 1.9,
       "sources": [
-        "reba-trending#9",
-        "reba-popular#9"
+        "reba-trending#9"
       ],
-      "show": "shadow punisher",
+      "show": "one night only",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/ba2dc15e-6915-4f9a-9f8b-ccc8d2609f72": {
+      "hot": 9.6,
+      "points": 10,
+      "sources": [
+        "reba-new#0"
+      ],
+      "show": "detective chen",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/7bf6dcbf-1e9e-4f85-8043-6aa30e090516": {
+      "hot": 9.2,
+      "points": 9.1,
+      "sources": [
+        "reba-new#1"
+      ],
+      "show": "swordfish",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/a1ff8f30-b28f-42e8-8d24-cf836fb33ea0": {
+      "hot": 8.8,
+      "points": 8.2,
+      "sources": [
+        "reba-new#2"
+      ],
+      "show": "tai chi master",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/5cfb40d7-c797-4585-b357-3cd0b4d5c65c": {
@@ -117,6 +142,15 @@
       "show": "the bucket list",
       "match": "narrator"
     },
+    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
+      "hot": 6.8,
+      "points": 3.7,
+      "sources": [
+        "reba-popular#7"
+      ],
+      "show": "the royal gambler",
+      "match": "narrator"
+    },
     "https://www.rebamovie.com/movie/b971c067-bea5-493e-a47c-31105fe97710": {
       "hot": 6.4,
       "points": 2.8,
@@ -124,6 +158,15 @@
         "reba-popular#8"
       ],
       "show": "heart of the beast",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
+      "hot": 6,
+      "points": 1.9,
+      "sources": [
+        "reba-popular#9"
+      ],
+      "show": "shadow punisher",
       "match": "narrator"
     },
     "https://agasobanuyelive.com/beauty-in-black-s02-review/": {
