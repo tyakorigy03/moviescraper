@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T21:44:25.642Z",
+  "updatedAt": "2026-12-14T14:15:49.658Z",
   "signals": {
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
       "hot": 9.9,
@@ -22,42 +22,42 @@
       "show": "way of the warrior kid",
       "match": "narrator"
     },
+    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
+      "hot": 8,
+      "points": 6.4,
+      "sources": [
+        "reba-trending#4"
+      ],
+      "show": "threesome",
+      "match": "narrator"
+    },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
       "hot": 9.9,
-      "points": 16.4,
+      "points": 15.5,
       "sources": [
-        "reba-trending#4",
+        "reba-trending#5",
         "reba-popular#0"
       ],
       "show": "lupin",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
-      "hot": 7.6,
-      "points": 5.5,
+    "https://www.rebamovie.com/movie/ba2dc15e-6915-4f9a-9f8b-ccc8d2609f72": {
+      "hot": 7.2,
+      "points": 4.6,
       "sources": [
-        "reba-trending#5"
+        "reba-trending#6"
       ],
-      "show": "threesome",
+      "show": "detective chen",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
-      "hot": 9.3,
-      "points": 10.1,
+      "hot": 9.2,
+      "points": 9.2,
       "sources": [
-        "reba-trending#6",
+        "reba-trending#7",
         "reba-popular#5"
       ],
       "show": "friends sex and games",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/ba2dc15e-6915-4f9a-9f8b-ccc8d2609f72": {
-      "hot": 6.8,
-      "points": 3.7,
-      "sources": [
-        "reba-trending#7"
-      ],
-      "show": "detective chen",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/b7975da1-774f-4f6c-9b77-d3fd5cd59833": {
@@ -88,40 +88,76 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/b5061ef4-6648-4591-96f1-8a92cdd36d14": {
-      "hot": 9.2,
-      "points": 9.1,
-      "sources": [
-        "reba-new#1"
-      ],
-      "show": "the remarried empress",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/a62b69f7-4198-43df-a989-a14d2fb5b014": {
       "hot": 8.8,
       "points": 8.2,
       "sources": [
         "reba-new#2"
       ],
-      "show": "sandokan",
+      "show": "the remarried empress",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/92885a72-3003-416b-b317-9998c98523a2": {
+    "https://www.rebamovie.com/movie/a62b69f7-4198-43df-a989-a14d2fb5b014": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
+      "show": "sandokan",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/92885a72-3003-416b-b317-9998c98523a2": {
+      "hot": 8,
+      "points": 6.4,
+      "sources": [
+        "reba-new#4"
+      ],
       "show": "the body",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/1d53e378-6662-4ad6-be62-0988e5c4d5a2": {
+    "https://www.rebamovie.com/movie/567adac1-6da3-4a3e-b304-82619a516ff9": {
+      "hot": 7.6,
+      "points": 5.5,
+      "sources": [
+        "reba-new#5"
+      ],
+      "show": "shootout at wadala",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/441e9d62-ff22-4863-a38c-de24d6409904": {
+      "hot": 7.2,
+      "points": 4.6,
+      "sources": [
+        "reba-new#6"
+      ],
+      "show": "the man with the bag",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/5b6f2721-f6a3-4c45-81e8-6f6c85e500f7": {
+      "hot": 6.8,
+      "points": 3.7,
+      "sources": [
+        "reba-new#7"
+      ],
+      "show": "baby do die do",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/c89f8c8d-484b-4f9c-b6ed-602545350c36": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
       "show": "model citizen",
-      "match": "score"
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/80390773-5f7d-4aa3-bfee-768175999df2": {
+      "hot": 6,
+      "points": 1.9,
+      "sources": [
+        "reba-new#9"
+      ],
+      "show": "the eagle",
+      "match": "narrator"
     },
     "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
       "hot": 7.2,
