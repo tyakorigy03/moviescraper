@@ -1,25 +1,26 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T22:03:13.586Z",
+  "updatedAt": "2026-12-19T05:18:43.203Z",
   "signals": {
-    "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
-      "hot": 10,
-      "points": 19.2,
+    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
+      "hot": 9.9,
+      "points": 12.8,
       "sources": [
         "reba-trending#0",
-        "reba-new#8",
-        "reba-popular#4"
-      ],
-      "show": "drishyam 3 the conclusion",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
-      "hot": 9.2,
-      "points": 9.1,
-      "sources": [
-        "reba-trending#1"
+        "reba-popular#8"
       ],
       "show": "threesome",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
+      "hot": 9.9,
+      "points": 18.3,
+      "sources": [
+        "reba-trending#1",
+        "reba-new#9",
+        "reba-popular#3"
+      ],
+      "show": "drishyam 3 the conclusion",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
@@ -33,21 +34,21 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.7,
-      "points": 13.7,
+      "hot": 9.5,
+      "points": 11.9,
       "sources": [
         "reba-trending#5",
-        "reba-popular#2"
+        "reba-popular#4"
       ],
       "show": "lupin",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
-      "hot": 9.4,
+      "hot": 9.3,
       "points": 10.1,
       "sources": [
-        "reba-trending#7",
-        "reba-new#4"
+        "reba-trending#6",
+        "reba-new#5"
       ],
       "show": "bad day",
       "match": "narrator"
@@ -56,10 +57,21 @@
       "hot": 9,
       "points": 7.4,
       "sources": [
-        "reba-trending#8",
-        "reba-new#6"
+        "reba-trending#7",
+        "reba-new#7"
       ],
       "show": "how to rob a bank",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
+      "hot": 9.6,
+      "points": 10.2,
+      "sources": [
+        "reba-trending#8",
+        "reba-new#8",
+        "reba-popular#6"
+      ],
+      "show": "shadow punisher",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
@@ -72,41 +84,58 @@
       "show": "friends sex and games",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/a6a1dda1-49c1-4dec-a0da-eacf2967d364": {
+    "https://www.rebamovie.com/movie/0accacc8-c0fe-40bd-aa35-e20c6060c0f0": {
       "hot": 9.6,
       "points": 10,
       "sources": [
         "reba-new#0"
       ],
-      "show": "die my love",
-      "match": "score"
+      "show": "proxies b",
+      "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/b8a5b7c0-fd27-4626-9b46-c4017e0ca4b6": {
+    "https://www.rebamovie.com/movie/65629f31-da61-4ec0-97cd-bde82584d9f5": {
+      "hot": 9.2,
+      "points": 9.1,
+      "sources": [
+        "reba-new#1"
+      ],
+      "show": "proxies a",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/335b0b61-12d3-4017-9065-2b01e7d2f885": {
+      "hot": 8.8,
+      "points": 8.2,
+      "sources": [
+        "reba-new#2"
+      ],
+      "show": "die my love",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/e2f9d433-5247-4a0d-b0fd-3682711a4d3b": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
+      "show": "whalefall",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/b8a5b7c0-fd27-4626-9b46-c4017e0ca4b6": {
+      "hot": 8,
+      "points": 6.4,
+      "sources": [
+        "reba-new#4"
+      ],
       "show": "anakapalli",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/d114d9bd-8fd0-4f29-b483-aa5195742c76": {
-      "hot": 7.6,
-      "points": 5.5,
+      "hot": 7.2,
+      "points": 4.6,
       "sources": [
-        "reba-new#5"
+        "reba-new#6"
       ],
       "show": "paper tiger",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 9.1,
-      "points": 8.3,
-      "sources": [
-        "reba-new#7",
-        "reba-popular#6"
-      ],
-      "show": "shadow punisher",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/1bca66dd-a72d-4073-a2ac-aa8ee121fabf": {
@@ -119,10 +148,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 6.4,
-      "points": 2.8,
+      "hot": 6,
+      "points": 1.9,
       "sources": [
-        "reba-popular#8"
+        "reba-popular#9"
       ],
       "show": "the royal gambler",
       "match": "narrator"
