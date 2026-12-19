@@ -51926,5 +51926,53 @@
   {
     "message": "Failed scraping #: cleanSiteCountry is not defined",
     "timestamp": "2026-12-19T18:17:21.912Z"
+  },
+  {
+    "message": "downloadData did not mint for Take Charge of My Heart - S01E04 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-19T19:43:45.924Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E01 (attempt 1)",
+    "timestamp": "2026-12-19T19:47:39.553Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E01 (attempt 2)",
+    "timestamp": "2026-12-19T19:47:43.742Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E01 (attempt 3)",
+    "timestamp": "2026-12-19T19:47:53.100Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E02 (attempt 1)",
+    "timestamp": "2026-12-19T19:48:00.319Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E02 (attempt 2)",
+    "timestamp": "2026-12-19T19:48:09.073Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E02 (attempt 3)",
+    "timestamp": "2026-12-19T19:48:19.332Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E03 (attempt 1)",
+    "timestamp": "2026-12-19T19:48:31.022Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E03 (attempt 2)",
+    "timestamp": "2026-12-19T19:48:44.300Z"
+  },
+  {
+    "message": "downloadData empty for Within the Grip - S01E03 (attempt 3)",
+    "timestamp": "2026-12-19T19:48:59.041Z"
+  },
+  {
+    "message": "downloadData did not mint for The Ruins — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-19T19:53:49.640Z"
+  },
+  {
+    "message": "downloadData did not mint for Clash of the Titans — returned our own token back (strike 2/3)",
+    "timestamp": "2026-12-19T19:53:50.956Z"
   }
 ]
