@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T21:23:54.905Z",
+  "updatedAt": "2026-12-20T05:08:46.380Z",
   "signals": {
     "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
       "hot": 9.9,
@@ -23,10 +23,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
-      "hot": 9.9,
-      "points": 16.4,
+      "hot": 10,
+      "points": 18.2,
       "sources": [
-        "reba-trending#4",
+        "reba-trending#2",
         "reba-new#0"
       ],
       "show": "proxies",
