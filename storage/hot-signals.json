@@ -1,12 +1,23 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T05:08:46.380Z",
+  "updatedAt": "2026-12-20T12:26:11.268Z",
   "signals": {
-    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
-      "hot": 9.9,
-      "points": 13.7,
+    "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
+      "hot": 10,
+      "points": 22.8,
       "sources": [
         "reba-trending#0",
+        "reba-new#0",
+        "reba-popular#8"
+      ],
+      "show": "proxies",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
+      "hot": 9.7,
+      "points": 12.8,
+      "sources": [
+        "reba-trending#1",
         "reba-popular#7"
       ],
       "show": "threesome",
@@ -14,29 +25,29 @@
     },
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
       "hot": 9.9,
-      "points": 17.3,
+      "points": 16.4,
       "sources": [
-        "reba-trending#1",
+        "reba-trending#2",
         "reba-popular#2"
       ],
       "show": "drishyam 3 the conclusion",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
-      "hot": 10,
-      "points": 18.2,
+    "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
+      "hot": 9.4,
+      "points": 11,
       "sources": [
-        "reba-trending#2",
-        "reba-new#0"
+        "reba-trending#5",
+        "reba-new#5"
       ],
-      "show": "proxies",
+      "show": "bad day",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 9.9,
-      "points": 15.5,
+      "points": 14.6,
       "sources": [
-        "reba-trending#5",
+        "reba-trending#6",
         "reba-popular#0"
       ],
       "show": "way of the warrior kid",
@@ -44,22 +55,12 @@
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
       "hot": 9.4,
-      "points": 11,
+      "points": 10.1,
       "sources": [
-        "reba-trending#6",
+        "reba-trending#7",
         "reba-popular#4"
       ],
       "show": "lupin",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
-      "hot": 9.2,
-      "points": 9.2,
-      "sources": [
-        "reba-trending#7",
-        "reba-new#5"
-      ],
-      "show": "bad day",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/f344be54-da95-4fdb-a4ab-f3bfe8f0d16c": {
@@ -163,10 +164,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 6.4,
-      "points": 2.8,
+      "hot": 6,
+      "points": 1.9,
       "sources": [
-        "reba-popular#8"
+        "reba-popular#9"
       ],
       "show": "the royal gambler",
       "match": "narrator"
