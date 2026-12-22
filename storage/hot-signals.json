@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T14:09:46.828Z",
+  "updatedAt": "2026-12-22T23:11:58.480Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 10,
       "points": 23.7,
       "sources": [
         "reba-trending#0",
-        "reba-new#2",
-        "reba-popular#5"
+        "reba-new#3",
+        "reba-popular#4"
       ],
       "show": "proxies",
       "match": "narrator"
@@ -34,43 +34,43 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
-      "hot": 9.2,
-      "points": 9.2,
+      "hot": 9.1,
+      "points": 8.3,
       "sources": [
         "reba-trending#5",
-        "reba-new#7"
+        "reba-new#8"
       ],
       "show": "bad day",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.4,
-      "points": 11,
+      "hot": 9.3,
+      "points": 10.1,
       "sources": [
         "reba-trending#6",
-        "reba-popular#4"
+        "reba-popular#5"
       ],
       "show": "lupin",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 8.8,
-      "points": 6.5,
-      "sources": [
-        "reba-trending#7",
-        "reba-popular#8"
-      ],
-      "show": "shadow punisher",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 9.7,
-      "points": 11.9,
+      "points": 12.8,
       "sources": [
-        "reba-trending#8",
+        "reba-trending#7",
         "reba-popular#1"
       ],
       "show": "way of the warrior kid",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
+      "hot": 8.7,
+      "points": 5.6,
+      "sources": [
+        "reba-trending#8",
+        "reba-popular#8"
+      ],
+      "show": "shadow punisher",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/f344be54-da95-4fdb-a4ab-f3bfe8f0d16c": {
@@ -82,76 +82,76 @@
       "show": "how to rob a bank",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/d247a422-bb6a-4e0f-a8f1-63664f575e72": {
+    "https://www.rebamovie.com/movie/bbec19db-fd97-4b3f-b2de-ecf19cbc2a18": {
       "hot": 9.6,
       "points": 10,
       "sources": [
         "reba-new#0"
       ],
-      "show": "born to fight",
+      "show": "kungfu",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
+    "https://www.rebamovie.com/movie/d247a422-bb6a-4e0f-a8f1-63664f575e72": {
       "hot": 9.2,
       "points": 9.1,
       "sources": [
         "reba-new#1"
       ],
+      "show": "born to fight",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
+      "hot": 8.8,
+      "points": 8.2,
+      "sources": [
+        "reba-new#2"
+      ],
       "show": "ramayana rise of a legend",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/335b0b61-12d3-4017-9065-2b01e7d2f885": {
-      "hot": 8.4,
-      "points": 7.3,
-      "sources": [
-        "reba-new#3"
-      ],
-      "show": "die my love",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/e2f9d433-5247-4a0d-b0fd-3682711a4d3b": {
       "hot": 8,
       "points": 6.4,
       "sources": [
         "reba-new#4"
       ],
-      "show": "whalefall",
+      "show": "die my love",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/b8a5b7c0-fd27-4626-9b46-c4017e0ca4b6": {
+    "https://www.rebamovie.com/movie/e2f9d433-5247-4a0d-b0fd-3682711a4d3b": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "anakapalli",
+      "show": "whalefall",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/d114d9bd-8fd0-4f29-b483-aa5195742c76": {
+    "https://www.rebamovie.com/movie/b8a5b7c0-fd27-4626-9b46-c4017e0ca4b6": {
       "hot": 7.2,
       "points": 4.6,
       "sources": [
         "reba-new#6"
       ],
+      "show": "anakapalli",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/d114d9bd-8fd0-4f29-b483-aa5195742c76": {
+      "hot": 6.8,
+      "points": 3.7,
+      "sources": [
+        "reba-new#7"
+      ],
       "show": "paper tiger",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/b5061ef4-6648-4591-96f1-8a92cdd36d14": {
-      "hot": 6.4,
-      "points": 2.8,
-      "sources": [
-        "reba-new#8"
-      ],
-      "show": "the remarried empress",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/5cfb40d7-c797-4585-b357-3cd0b4d5c65c": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "moving",
+      "show": "the remarried empress",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
