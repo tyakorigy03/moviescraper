@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:06:39.440Z",
+  "updatedAt": "2026-12-23T13:54:37.012Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 10,
@@ -53,33 +53,34 @@
       "show": "lupin",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 8.8,
-      "points": 6.5,
-      "sources": [
-        "reba-trending#7",
-        "reba-popular#8"
-      ],
-      "show": "shadow punisher",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 9.7,
-      "points": 11.9,
+      "points": 12.8,
       "sources": [
-        "reba-trending#8",
+        "reba-trending#7",
         "reba-popular#1"
       ],
       "show": "way of the warrior kid",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/f344be54-da95-4fdb-a4ab-f3bfe8f0d16c": {
-      "hot": 6,
-      "points": 1.9,
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
+      "hot": 8.7,
+      "points": 5.6,
       "sources": [
-        "reba-trending#9"
+        "reba-trending#8",
+        "reba-popular#8"
       ],
-      "show": "how to rob a bank",
+      "show": "shadow punisher",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
+      "hot": 9.5,
+      "points": 10.1,
+      "sources": [
+        "reba-trending#9",
+        "reba-new#2"
+      ],
+      "show": "ramayana rise of a legend",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/bbec19db-fd97-4b3f-b2de-ecf19cbc2a18": {
@@ -98,15 +99,6 @@
         "reba-new#1"
       ],
       "show": "born to fight",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
-      "hot": 8.8,
-      "points": 8.2,
-      "sources": [
-        "reba-new#2"
-      ],
-      "show": "ramayana rise of a legend",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/335b0b61-12d3-4017-9065-2b01e7d2f885": {
