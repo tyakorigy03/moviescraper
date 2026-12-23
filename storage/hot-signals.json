@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T13:54:37.012Z",
+  "updatedAt": "2026-12-23T23:02:10.834Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 10,
@@ -34,10 +34,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
-      "hot": 9.3,
-      "points": 9.2,
+      "hot": 9.1,
+      "points": 8.3,
       "sources": [
-        "reba-trending#4",
+        "reba-trending#5",
         "reba-new#8"
       ],
       "show": "bad day",
