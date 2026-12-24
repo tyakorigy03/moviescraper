@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T06:12:54.535Z",
+  "updatedAt": "2026-12-24T13:58:47.666Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 10,
@@ -63,24 +63,24 @@
       "show": "way of the warrior kid",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 8.7,
-      "points": 5.6,
+    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
+      "hot": 9.6,
+      "points": 11,
       "sources": [
         "reba-trending#8",
-        "reba-popular#8"
-      ],
-      "show": "shadow punisher",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
-      "hot": 9.5,
-      "points": 10.1,
-      "sources": [
-        "reba-trending#9",
         "reba-new#2"
       ],
       "show": "ramayana rise of a legend",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
+      "hot": 8.6,
+      "points": 4.7,
+      "sources": [
+        "reba-trending#9",
+        "reba-popular#8"
+      ],
+      "show": "shadow punisher",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/bbec19db-fd97-4b3f-b2de-ecf19cbc2a18": {
