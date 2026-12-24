@@ -54038,5 +54038,17 @@
   {
     "message": "Failed scraping #: cleanSiteCountry is not defined",
     "timestamp": "2026-12-23T23:27:08.609Z"
+  },
+  {
+    "message": "downloadData did not mint for Take Charge of My Heart - S01E04 — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-24T01:50:03.299Z"
+  },
+  {
+    "message": "downloadData did not mint for The Ruins — returned our own token back (strike 1/3)",
+    "timestamp": "2026-12-24T01:57:46.941Z"
+  },
+  {
+    "message": "downloadData did not mint for Clash of the Titans — returned our own token back (strike 2/3)",
+    "timestamp": "2026-12-24T01:57:47.866Z"
   }
 ]
