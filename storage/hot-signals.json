@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T23:02:10.834Z",
+  "updatedAt": "2026-12-24T06:12:54.535Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 10,
@@ -14,11 +14,11 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
-      "hot": 9.7,
-      "points": 12.8,
+      "hot": 9.8,
+      "points": 13.7,
       "sources": [
         "reba-trending#1",
-        "reba-popular#7"
+        "reba-popular#6"
       ],
       "show": "threesome",
       "match": "narrator"
@@ -33,24 +33,24 @@
       "show": "drishyam 3 the conclusion",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
-      "hot": 9.1,
-      "points": 8.3,
+    "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
+      "hot": 9.4,
+      "points": 11,
       "sources": [
         "reba-trending#5",
-        "reba-new#8"
-      ],
-      "show": "bad day",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.3,
-      "points": 10.1,
-      "sources": [
-        "reba-trending#6",
         "reba-popular#5"
       ],
       "show": "lupin",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
+      "hot": 9,
+      "points": 7.4,
+      "sources": [
+        "reba-trending#6",
+        "reba-new#8"
+      ],
+      "show": "bad day",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
@@ -147,10 +147,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
-      "hot": 7.2,
-      "points": 4.6,
+      "hot": 6.8,
+      "points": 3.7,
       "sources": [
-        "reba-popular#6"
+        "reba-popular#7"
       ],
       "show": "friends sex and games",
       "match": "narrator"
