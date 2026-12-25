@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T13:55:00.682Z",
+  "updatedAt": "2026-12-25T22:59:19.005Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
@@ -33,22 +33,13 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.5,
-      "points": 11.9,
+      "hot": 9.4,
+      "points": 11,
       "sources": [
-        "reba-trending#4",
+        "reba-trending#5",
         "reba-popular#5"
       ],
       "show": "lupin",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
-      "hot": 7.2,
-      "points": 4.6,
-      "sources": [
-        "reba-trending#6"
-      ],
-      "show": "ramayana rise of a legend",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
@@ -71,31 +62,76 @@
       "show": "shadow punisher",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/919a72ec-ce36-432c-843d-414e9f82a4b5": {
-      "hot": 6,
-      "points": 1.9,
+    "https://www.rebamovie.com/movie/e1bddcc8-5baa-43a8-8c79-74c750b6e4af": {
+      "hot": 9.6,
+      "points": 10,
       "sources": [
-        "reba-trending#9"
+        "reba-new#0"
       ],
-      "show": "prison break",
+      "show": "ramayana c rise of a legend",
       "match": "narrator"
     },
-    "https://agasobanuyelive.com/red-one-review/": {
+    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
+      "hot": 8.4,
+      "points": 7.3,
+      "sources": [
+        "reba-new#3"
+      ],
+      "show": "all dogs go to heaven",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
+      "hot": 8,
+      "points": 6.4,
+      "sources": [
+        "reba-new#4"
+      ],
+      "show": "reawaken man the red",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/2beb59b5-bc16-4c7f-9b5a-10a9fb038242": {
+      "hot": 7.6,
+      "points": 5.5,
+      "sources": [
+        "reba-new#5"
+      ],
+      "show": "sakamoto days",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/46414c43-babc-4ee7-a229-0a8157456dc8": {
+      "hot": 7.2,
+      "points": 4.6,
+      "sources": [
+        "reba-new#6"
+      ],
+      "show": "yuva",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/910f4d6e-e1bf-4560-9dbb-b8df8a5b64f6": {
+      "hot": 6.8,
+      "points": 3.7,
+      "sources": [
+        "reba-new#7"
+      ],
+      "show": "bheeshma",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/f9421d33-1ac9-48b0-b202-e51c6b4c6d93": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "red one",
+      "show": "in the land of saints and sinners",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/bbec19db-fd97-4b3f-b2de-ecf19cbc2a18": {
+    "https://www.rebamovie.com/movie/a961f951-b022-4a46-8b5a-bd6d1cf1539f": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "kungfu",
+      "show": "desu7",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
