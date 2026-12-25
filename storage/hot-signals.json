@@ -1,13 +1,12 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T06:10:07.458Z",
+  "updatedAt": "2026-12-25T13:55:00.682Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
-      "hot": 10,
-      "points": 21.9,
+      "hot": 9.9,
+      "points": 16.4,
       "sources": [
         "reba-trending#0",
-        "reba-new#5",
         "reba-popular#4"
       ],
       "show": "proxies",
@@ -44,11 +43,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
-      "hot": 9.4,
-      "points": 11,
+      "hot": 7.2,
+      "points": 4.6,
       "sources": [
-        "reba-trending#6",
-        "reba-new#4"
+        "reba-trending#6"
       ],
       "show": "ramayana rise of a legend",
       "match": "narrator"
@@ -73,67 +71,31 @@
       "show": "shadow punisher",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/8513aa57-2bbb-4931-88d0-cb7409c0e503": {
+    "https://www.rebamovie.com/movie/919a72ec-ce36-432c-843d-414e9f82a4b5": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-trending#9"
       ],
-      "show": "bad day",
+      "show": "prison break",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/bbec19db-fd97-4b3f-b2de-ecf19cbc2a18": {
-      "hot": 8.8,
-      "points": 8.2,
-      "sources": [
-        "reba-new#2"
-      ],
-      "show": "kungfu",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/d247a422-bb6a-4e0f-a8f1-63664f575e72": {
-      "hot": 8.4,
-      "points": 7.3,
-      "sources": [
-        "reba-new#3"
-      ],
-      "show": "born to fight",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/335b0b61-12d3-4017-9065-2b01e7d2f885": {
-      "hot": 7.2,
-      "points": 4.6,
-      "sources": [
-        "reba-new#6"
-      ],
-      "show": "die my love",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/e2f9d433-5247-4a0d-b0fd-3682711a4d3b": {
-      "hot": 6.8,
-      "points": 3.7,
-      "sources": [
-        "reba-new#7"
-      ],
-      "show": "whalefall",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/b8a5b7c0-fd27-4626-9b46-c4017e0ca4b6": {
+    "https://agasobanuyelive.com/red-one-review/": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "anakapalli",
+      "show": "red one",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/d114d9bd-8fd0-4f29-b483-aa5195742c76": {
+    "https://www.rebamovie.com/movie/bbec19db-fd97-4b3f-b2de-ecf19cbc2a18": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "paper tiger",
+      "show": "kungfu",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
