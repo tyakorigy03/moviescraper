@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T13:13:58.100Z",
+  "updatedAt": "2026-12-26T21:55:22.599Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
@@ -13,10 +13,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
-      "hot": 9.8,
-      "points": 13.7,
+      "hot": 9.7,
+      "points": 12.8,
       "sources": [
-        "reba-trending#1",
+        "reba-trending#2",
         "reba-popular#6"
       ],
       "show": "threesome",
@@ -70,14 +70,14 @@
       "show": "ramayana c rise of a legend",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/ee8cca60-7531-45d1-8357-148566e4f8c7": {
+    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
       "show": "perfect crown",
-      "match": "score"
+      "match": "narrator"
     },
     "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
       "hot": 8,
