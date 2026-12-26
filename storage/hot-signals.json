@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T05:59:14.795Z",
+  "updatedAt": "2026-12-26T13:13:58.100Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
@@ -33,10 +33,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.4,
-      "points": 11,
+      "hot": 9.3,
+      "points": 10.1,
       "sources": [
-        "reba-trending#5",
+        "reba-trending#6",
         "reba-popular#5"
       ],
       "show": "lupin",
@@ -70,67 +70,67 @@
       "show": "ramayana c rise of a legend",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
+    "https://www.rebamovie.com/movie/ee8cca60-7531-45d1-8357-148566e4f8c7": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
-      "show": "all dogs go to heaven",
-      "match": "narrator"
+      "show": "perfect crown",
+      "match": "score"
     },
-    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
+    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
       "hot": 8,
       "points": 6.4,
       "sources": [
         "reba-new#4"
       ],
-      "show": "reawaken man the red",
+      "show": "all dogs go to heaven",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/2beb59b5-bc16-4c7f-9b5a-10a9fb038242": {
+    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "sakamoto days",
+      "show": "reawaken man the red",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/46414c43-babc-4ee7-a229-0a8157456dc8": {
+    "https://www.rebamovie.com/movie/2beb59b5-bc16-4c7f-9b5a-10a9fb038242": {
       "hot": 7.2,
       "points": 4.6,
       "sources": [
         "reba-new#6"
       ],
-      "show": "yuva",
+      "show": "sakamoto days",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/910f4d6e-e1bf-4560-9dbb-b8df8a5b64f6": {
+    "https://www.rebamovie.com/movie/46414c43-babc-4ee7-a229-0a8157456dc8": {
       "hot": 6.8,
       "points": 3.7,
       "sources": [
         "reba-new#7"
       ],
-      "show": "bheeshma",
+      "show": "yuva",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/f9421d33-1ac9-48b0-b202-e51c6b4c6d93": {
+    "https://www.rebamovie.com/movie/910f4d6e-e1bf-4560-9dbb-b8df8a5b64f6": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "in the land of saints and sinners",
+      "show": "bheeshma",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/a961f951-b022-4a46-8b5a-bd6d1cf1539f": {
+    "https://www.rebamovie.com/movie/f9421d33-1ac9-48b0-b202-e51c6b4c6d93": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "desu7",
+      "show": "in the land of saints and sinners",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
@@ -149,15 +149,6 @@
         "reba-popular#8"
       ],
       "show": "shadow punisher",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
-      "hot": 6,
-      "points": 1.9,
-      "sources": [
-        "reba-popular#9"
-      ],
-      "show": "the royal gambler",
       "match": "narrator"
     },
     "https://agasobanuyelive.com/beauty-in-black-s02-review/": {
