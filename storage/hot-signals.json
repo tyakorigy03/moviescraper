@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T22:59:19.005Z",
+  "updatedAt": "2026-12-26T05:59:14.795Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
@@ -23,10 +23,10 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
-      "hot": 9.9,
-      "points": 16.4,
+      "hot": 9.8,
+      "points": 15.5,
       "sources": [
-        "reba-trending#2",
+        "reba-trending#3",
         "reba-popular#2"
       ],
       "show": "drishyam 3 the conclusion",
@@ -44,22 +44,21 @@
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 9.7,
-      "points": 12.8,
+      "points": 11.9,
       "sources": [
-        "reba-trending#7",
+        "reba-trending#8",
         "reba-popular#1"
       ],
       "show": "way of the warrior kid",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
-      "hot": 8.7,
-      "points": 5.6,
+    "https://www.rebamovie.com/movie/919a72ec-ce36-432c-843d-414e9f82a4b5": {
+      "hot": 6,
+      "points": 1.9,
       "sources": [
-        "reba-trending#8",
-        "reba-popular#8"
+        "reba-trending#9"
       ],
-      "show": "shadow punisher",
+      "show": "prison break",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/e1bddcc8-5baa-43a8-8c79-74c750b6e4af": {
@@ -141,6 +140,24 @@
         "reba-popular#7"
       ],
       "show": "friends sex and games",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
+      "hot": 6.4,
+      "points": 2.8,
+      "sources": [
+        "reba-popular#8"
+      ],
+      "show": "shadow punisher",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/20ee23c1-5bf5-44fe-8187-b18fbe3d89d2": {
+      "hot": 6,
+      "points": 1.9,
+      "sources": [
+        "reba-popular#9"
+      ],
+      "show": "the royal gambler",
       "match": "narrator"
     },
     "https://agasobanuyelive.com/beauty-in-black-s02-review/": {
