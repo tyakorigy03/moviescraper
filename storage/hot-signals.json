@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T21:55:22.599Z",
+  "updatedAt": "2026-12-27T05:51:47.699Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
@@ -24,9 +24,9 @@
     },
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
       "hot": 9.8,
-      "points": 15.5,
+      "points": 14.6,
       "sources": [
-        "reba-trending#3",
+        "reba-trending#4",
         "reba-popular#2"
       ],
       "show": "drishyam 3 the conclusion",
@@ -42,32 +42,24 @@
       "show": "lupin",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
-      "hot": 9.7,
-      "points": 11.9,
-      "sources": [
-        "reba-trending#8",
-        "reba-popular#1"
-      ],
-      "show": "way of the warrior kid",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/919a72ec-ce36-432c-843d-414e9f82a4b5": {
-      "hot": 6,
-      "points": 1.9,
-      "sources": [
-        "reba-trending#9"
-      ],
-      "show": "prison break",
-      "match": "narrator"
-    },
     "https://www.rebamovie.com/movie/e1bddcc8-5baa-43a8-8c79-74c750b6e4af": {
-      "hot": 9.6,
-      "points": 10,
+      "hot": 9.9,
+      "points": 13.7,
       "sources": [
+        "reba-trending#7",
         "reba-new#0"
       ],
       "show": "ramayana c rise of a legend",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
+      "hot": 9.7,
+      "points": 11,
+      "sources": [
+        "reba-trending#9",
+        "reba-popular#1"
+      ],
+      "show": "way of the warrior kid",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
