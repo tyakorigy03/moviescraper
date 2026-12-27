@@ -1,16 +1,27 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T05:51:47.699Z",
+  "updatedAt": "2026-12-27T13:26:05.442Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
-      "points": 16.4,
+      "points": 17.3,
       "sources": [
         "reba-trending#0",
-        "reba-popular#4"
+        "reba-popular#3"
       ],
       "show": "proxies",
       "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
+      "hot": 9.9,
+      "points": 17.4,
+      "sources": [
+        "reba-trending#1",
+        "reba-new#4",
+        "reba-popular#9"
+      ],
+      "show": "ramayana rise of a legend",
+      "match": "score"
     },
     "https://www.rebamovie.com/movie/a5232584-3338-4102-a98a-6dc9cb8f460e": {
       "hot": 9.7,
@@ -24,114 +35,123 @@
     },
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
       "hot": 9.8,
-      "points": 14.6,
+      "points": 15.5,
       "sources": [
-        "reba-trending#4",
+        "reba-trending#3",
         "reba-popular#2"
       ],
       "show": "drishyam 3 the conclusion",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.3,
-      "points": 10.1,
+      "hot": 9.4,
+      "points": 11,
       "sources": [
-        "reba-trending#6",
+        "reba-trending#5",
         "reba-popular#5"
       ],
       "show": "lupin",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/e1bddcc8-5baa-43a8-8c79-74c750b6e4af": {
-      "hot": 9.9,
-      "points": 13.7,
+    "https://www.rebamovie.com/movie/919a72ec-ce36-432c-843d-414e9f82a4b5": {
+      "hot": 6.8,
+      "points": 3.7,
       "sources": [
-        "reba-trending#7",
-        "reba-new#0"
+        "reba-trending#7"
       ],
-      "show": "ramayana c rise of a legend",
+      "show": "prison break",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
       "hot": 9.7,
-      "points": 11,
+      "points": 11.9,
       "sources": [
-        "reba-trending#9",
+        "reba-trending#8",
         "reba-popular#1"
       ],
       "show": "way of the warrior kid",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
+    "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
+      "hot": 8.7,
+      "points": 5.6,
+      "sources": [
+        "reba-trending#9",
+        "reba-popular#7"
+      ],
+      "show": "friends sex and games",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/e08ac0a9-7f9a-433f-8633-178f84823df0": {
+      "hot": 9.2,
+      "points": 9.1,
+      "sources": [
+        "reba-new#1"
+      ],
+      "show": "blossom in darkness",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/6bbeed3a-8933-42f7-91ed-a492f807f095": {
+      "hot": 8.8,
+      "points": 8.2,
+      "sources": [
+        "reba-new#2"
+      ],
+      "show": "ghost soldier",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/3cab56a0-883f-41b3-8da9-9bb3d77f07fc": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
-      "show": "perfect crown",
+      "show": "scene",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
-      "hot": 8,
-      "points": 6.4,
-      "sources": [
-        "reba-new#4"
-      ],
-      "show": "all dogs go to heaven",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
+    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "reawaken man the red",
+      "show": "perfect crown",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/2beb59b5-bc16-4c7f-9b5a-10a9fb038242": {
+    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
       "hot": 7.2,
       "points": 4.6,
       "sources": [
         "reba-new#6"
       ],
-      "show": "sakamoto days",
+      "show": "all dogs go to heaven",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/46414c43-babc-4ee7-a229-0a8157456dc8": {
+    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
       "hot": 6.8,
       "points": 3.7,
       "sources": [
         "reba-new#7"
       ],
-      "show": "yuva",
+      "show": "reawaken man the red",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/910f4d6e-e1bf-4560-9dbb-b8df8a5b64f6": {
+    "https://www.rebamovie.com/movie/2beb59b5-bc16-4c7f-9b5a-10a9fb038242": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "bheeshma",
+      "show": "sakamoto days",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/f9421d33-1ac9-48b0-b202-e51c6b4c6d93": {
+    "https://www.rebamovie.com/movie/46414c43-babc-4ee7-a229-0a8157456dc8": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "in the land of saints and sinners",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
-      "hot": 6.8,
-      "points": 3.7,
-      "sources": [
-        "reba-popular#7"
-      ],
-      "show": "friends sex and games",
+      "show": "yuva",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
