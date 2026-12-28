@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T06:44:34.306Z",
+  "updatedAt": "2026-12-28T22:32:46.846Z",
   "signals": {
     "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
       "hot": 9.9,
@@ -14,10 +14,10 @@
     },
     "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
       "hot": 9.9,
-      "points": 19.2,
+      "points": 17.4,
       "sources": [
         "reba-trending#1",
-        "reba-new#4",
+        "reba-new#6",
         "reba-popular#7"
       ],
       "show": "ramayana rise of a legend",
@@ -34,11 +34,12 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6bbeed3a-8933-42f7-91ed-a492f807f095": {
-      "hot": 9.8,
-      "points": 15.5,
+      "hot": 10,
+      "points": 22.8,
       "sources": [
         "reba-trending#3",
-        "reba-new#2"
+        "reba-new#1",
+        "reba-new#4"
       ],
       "show": "ghost soldier",
       "match": "narrator"
@@ -83,75 +84,57 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/03e7a0b1-c351-492f-b7dd-c31bf7fa02c7": {
-      "hot": 9.6,
-      "points": 10,
+      "hot": 8.8,
+      "points": 8.2,
       "sources": [
-        "reba-new#0"
+        "reba-new#2"
       ],
       "show": "key to the phoenix heart",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/e08ac0a9-7f9a-433f-8633-178f84823df0": {
-      "hot": 9.2,
-      "points": 9.1,
-      "sources": [
-        "reba-new#1"
-      ],
-      "show": "blossom in darkness",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/3cab56a0-883f-41b3-8da9-9bb3d77f07fc": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
-      "show": "scene",
+      "show": "blossom in darkness",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
+    "https://www.rebamovie.com/movie/3cab56a0-883f-41b3-8da9-9bb3d77f07fc": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "perfect crown",
+      "show": "scene",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
-      "hot": 7.2,
-      "points": 4.6,
-      "sources": [
-        "reba-new#6"
-      ],
-      "show": "all dogs go to heaven",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
+    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
       "hot": 6.8,
       "points": 3.7,
       "sources": [
         "reba-new#7"
       ],
-      "show": "reawaken man the red",
+      "show": "perfect crown",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/2beb59b5-bc16-4c7f-9b5a-10a9fb038242": {
+    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "sakamoto days",
+      "show": "all dogs go to heaven",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/46414c43-babc-4ee7-a229-0a8157456dc8": {
+    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "yuva",
+      "show": "reawaken man the red",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
