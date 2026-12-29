@@ -1,35 +1,36 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T07:14:46.309Z",
+  "updatedAt": "2026-12-29T20:01:15.655Z",
   "signals": {
-    "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
+    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
       "hot": 10,
-      "points": 18.2,
+      "points": 16.5,
       "sources": [
         "reba-trending#0",
-        "reba-popular#2"
-      ],
-      "show": "proxies",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
-      "hot": 9.9,
-      "points": 17.4,
-      "sources": [
-        "reba-trending#1",
-        "reba-new#6",
+        "reba-new#8",
         "reba-popular#7"
       ],
       "show": "ramayana rise of a legend",
       "match": "score"
     },
+    "https://www.rebamovie.com/movie/45631b75-804d-4421-9c11-47db30559166": {
+      "hot": 9.9,
+      "points": 18.2,
+      "sources": [
+        "reba-trending#1",
+        "reba-popular#1"
+      ],
+      "show": "proxies",
+      "match": "narrator"
+    },
     "https://www.rebamovie.com/movie/6bbeed3a-8933-42f7-91ed-a492f807f095": {
       "hot": 10,
-      "points": 23.7,
+      "points": 25.6,
       "sources": [
         "reba-trending#2",
-        "reba-new#1",
-        "reba-new#4"
+        "reba-trending#4",
+        "reba-new#4",
+        "reba-new#6"
       ],
       "show": "ghost soldier",
       "match": "narrator"
@@ -45,51 +46,32 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/cdfa9410-09a1-4aac-9589-57d0381af507": {
-      "hot": 9.8,
-      "points": 15.5,
+      "hot": 9.7,
+      "points": 13.7,
       "sources": [
-        "reba-trending#4",
-        "reba-popular#1"
+        "reba-trending#5",
+        "reba-popular#2"
       ],
       "show": "drishyam 3 the conclusion",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/919a72ec-ce36-432c-843d-414e9f82a4b5": {
-      "hot": 7.6,
-      "points": 5.5,
+      "hot": 7.2,
+      "points": 4.6,
       "sources": [
-        "reba-trending#5"
+        "reba-trending#6"
       ],
       "show": "prison break",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6d3a0be2-be9d-4d6b-923c-560acc8ee369": {
-      "hot": 9.2,
-      "points": 9.2,
+      "hot": 9.1,
+      "points": 8.3,
       "sources": [
-        "reba-trending#6",
+        "reba-trending#7",
         "reba-popular#6"
       ],
       "show": "lupin",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
-      "hot": 9.3,
-      "points": 9.2,
-      "sources": [
-        "reba-trending#8",
-        "reba-popular#4"
-      ],
-      "show": "way of the warrior kid",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/321f40c5-5b92-4e71-ac61-729afb8301fc": {
-      "hot": 9.6,
-      "points": 10,
-      "sources": [
-        "reba-new#0"
-      ],
-      "show": "nocturne",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/03e7a0b1-c351-492f-b7dd-c31bf7fa02c7": {
@@ -101,49 +83,49 @@
       "show": "key to the phoenix heart",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/e08ac0a9-7f9a-433f-8633-178f84823df0": {
+    "https://www.rebamovie.com/movie/321f40c5-5b92-4e71-ac61-729afb8301fc": {
       "hot": 8.4,
       "points": 7.3,
       "sources": [
         "reba-new#3"
       ],
-      "show": "blossom in darkness",
+      "show": "nocturne",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/3cab56a0-883f-41b3-8da9-9bb3d77f07fc": {
+    "https://www.rebamovie.com/movie/e08ac0a9-7f9a-433f-8633-178f84823df0": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "scene",
+      "show": "blossom in darkness",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
+    "https://www.rebamovie.com/movie/3cab56a0-883f-41b3-8da9-9bb3d77f07fc": {
       "hot": 6.8,
       "points": 3.7,
       "sources": [
         "reba-new#7"
       ],
-      "show": "perfect crown",
+      "show": "scene",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/53a3c7dc-ed88-4199-90ba-bf50b7545701": {
-      "hot": 6.4,
-      "points": 2.8,
-      "sources": [
-        "reba-new#8"
-      ],
-      "show": "all dogs go to heaven",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/1388f077-840a-4946-8b0b-4c8ce3ec5d5f": {
+    "https://www.rebamovie.com/movie/07db508e-dfc4-4f30-ac97-91e7ba43ee1c": {
       "hot": 6,
       "points": 1.9,
       "sources": [
         "reba-new#9"
       ],
-      "show": "reawaken man the red",
+      "show": "perfect crown",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
+      "hot": 8,
+      "points": 6.4,
+      "sources": [
+        "reba-popular#4"
+      ],
+      "show": "way of the warrior kid",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/22f032cc-fe14-48ed-b8de-f302d4691f5f": {
