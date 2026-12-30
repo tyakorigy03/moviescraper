@@ -163638,62 +163638,68 @@
       ]
     },
     "321f40c5-5b92-4e71-ac61-729afb8301fc": {
-      "at": "2026-12-29T12:19:18.437Z",
-      "badge": "S1 EP9",
+      "at": "2026-12-30T08:36:17.725Z",
+      "badge": "S1 EP10F",
       "type": "tv",
       "singleSeason": true,
       "entries": [
         {
           "title": "S01E01",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b0b82f9577fc44b1949cf93867ae7d02/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ1hJ02I10SXGllECvZnfC15el09tVzPhzhv9dEz4kGWAT5ryg-iq4d9TcrHg_9glaK6WyzH0dqrZfdRGXZqMFRc%26signature%3DplSf77vicSNeo-FeV-KiomqHfEngfdPYPWt6y8VsCi8",
-          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b0b82f9577fc44b1949cf93867ae7d02/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iMGI4MmY5NTc3ZmM0NGIxOTQ5Y2Y5Mzg2N2FlN2QwMi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik5vY3R1cm5lIC0gUzAxRTAxLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg2MzMxNDUsImp0aSI6IjU3NzkyNGNhLWZlMjItNDAzMC04ODMwLTU4YzQ4NDdiOTgzMiIsImlhdCI6MTc5ODU0Njc0NSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.IrSgejJKwir7AIJIqyl0QxO4JVEw1-Gjo9c6jYu_vto",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b0b82f9577fc44b1949cf93867ae7d02/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ_5Uf_ZrpfZajXvVPz_b_p8BqkjhT8EhWxp1xSIvN2v7vc7Vij8GUauY3m1v6rtDQ7bNk1kV4fakW0Uiu_PsGEE%26signature%3DMEEO7OjAZZWnLot69aSexcQivzPwXrVI9dYyQsgLXKg",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b0b82f9577fc44b1949cf93867ae7d02/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iMGI4MmY5NTc3ZmM0NGIxOTQ5Y2Y5Mzg2N2FlN2QwMi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik5vY3R1cm5lIC0gUzAxRTAxLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg3MDYxNjUsImp0aSI6ImZiNDc4N2ExLTllYWEtNDJlMy04ZWEzLTIxYzI2NDdmYWFhMCIsImlhdCI6MTc5ODYxOTc2NSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.scSiYPRTL4DZQsDi8hFFNvzrAOVoEFXCwmW8L1Kl4Qw",
           "direct": true
         },
         {
           "title": "S01E02",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_fef2bb48e4244afe9c50dab3896f3e3a/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ1hJ02I10SXGllECvZnfC15el09tVzPhzhv9dEz4kGWAT5ryg-iq4d9TcrHg_9glaK6WyzH0dqrZfdRGXZqMFRc%26signature%3DplSf77vicSNeo-FeV-KiomqHfEngfdPYPWt6y8VsCi8",
-          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_fef2bb48e4244afe9c50dab3896f3e3a/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9mZWYyYmI0OGU0MjQ0YWZlOWM1MGRhYjM4OTZmM2UzYS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik5vY3R1cm5lIC0gUzAxRTAyLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg2MzMxNDYsImp0aSI6IjRiNjMwYTY5LTYwM2QtNDEyOC1hMzY3LWRjYzEyZDhiZTFlZSIsImlhdCI6MTc5ODU0Njc0NiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.i8BZuRhmzKC6Fteox3hZNqczlYl0ss3Dd_yln07Zzx8",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_fef2bb48e4244afe9c50dab3896f3e3a/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ_5Uf_ZrpfZajXvVPz_b_p8BqkjhT8EhWxp1xSIvN2v7vc7Vij8GUauY3m1v6rtDQ7bNk1kV4fakW0Uiu_PsGEE%26signature%3DMEEO7OjAZZWnLot69aSexcQivzPwXrVI9dYyQsgLXKg",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_fef2bb48e4244afe9c50dab3896f3e3a/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9mZWYyYmI0OGU0MjQ0YWZlOWM1MGRhYjM4OTZmM2UzYS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik5vY3R1cm5lIC0gUzAxRTAyLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg3MDYxNjYsImp0aSI6ImQ3NmVlNGRhLWVlODYtNDdkZS1hMDk2LWFlMGQ5NzkxMTFjMiIsImlhdCI6MTc5ODYxOTc2NiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.2wy9j84gZ9mP55haKw00Nc1-3eN7t9XXfSYOPpjstdg",
           "direct": true
         },
         {
           "title": "S01E03",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_a6eb9b24fb064902a003a58ba93789e2/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ1hJ02I10SXGllECvZnfC15el09tVzPhzhv9dEz4kGWAT5ryg-iq4d9TcrHg_9glaK6WyzH0dqrZfdRGXZqMFRc%26signature%3DplSf77vicSNeo-FeV-KiomqHfEngfdPYPWt6y8VsCi8",
-          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_a6eb9b24fb064902a003a58ba93789e2/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9hNmViOWIyNGZiMDY0OTAyYTAwM2E1OGJhOTM3ODllMi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik5vY3R1cm5lIC0gUzAxRTAzLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg2MzMxNDcsImp0aSI6IjYwZGNkOGM4LWZiYzgtNDg0MC1hZWZiLTM3YzE2M2Q5NDljZiIsImlhdCI6MTc5ODU0Njc0NywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.KzkJ2YY5nKmVM95L3D8efVZJPFnUaQORrrsDqnB6g2I",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_a6eb9b24fb064902a003a58ba93789e2/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ_5Uf_ZrpfZajXvVPz_b_p8BqkjhT8EhWxp1xSIvN2v7vc7Vij8GUauY3m1v6rtDQ7bNk1kV4fakW0Uiu_PsGEE%26signature%3DMEEO7OjAZZWnLot69aSexcQivzPwXrVI9dYyQsgLXKg",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_a6eb9b24fb064902a003a58ba93789e2/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9hNmViOWIyNGZiMDY0OTAyYTAwM2E1OGJhOTM3ODllMi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik5vY3R1cm5lIC0gUzAxRTAzLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg3MDYxNjYsImp0aSI6ImFhMzU2MzcxLTdmMWQtNGI0YS1iZTdiLWUzNjA1NGY5YmYyNSIsImlhdCI6MTc5ODYxOTc2NiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.MkQx6NSAZ8MHXaYOjByqV3nzlT3IbP325Ch-xkIYbSU",
           "direct": true
         },
         {
           "title": "S01E04",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKIOGr0qnlRhoxfRvaXu7rdR8u-LOauOB7vlMrkbvL0DGdetqy7rekuEWiIsg_HauvmkXqoZrmZagaA0ScgquAeQ%26signature%3Ddo2F5Cl4h6TSSANSIejOpTMDAocauaf_Zv3QmTUH53M",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E05",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKIOGr0qnlRhoxfRvaXu7rdR8u-LOauOB7vlMrkbvL0DGdetqy7rekuEWiIsg_HauvmkXqoZrmZagaA0ScgquAeQ%26signature%3Ddo2F5Cl4h6TSSANSIejOpTMDAocauaf_Zv3QmTUH53M",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E06",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKIOGr0qnlRhoxfRvaXu7rdR8u-LOauOB7vlMrkbvL0DGdetqy7rekuEWiIsg_HauvmkXqoZrmZagaA0ScgquAeQ%26signature%3Ddo2F5Cl4h6TSSANSIejOpTMDAocauaf_Zv3QmTUH53M",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E07",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKIOGr0qnlRhoxfRvaXu7rdR8u-LOauOB7vlMrkbvL0DGdetqy7rekuEWiIsg_HauvmkXqoZrmZagaA0ScgquAeQ%26signature%3Ddo2F5Cl4h6TSSANSIejOpTMDAocauaf_Zv3QmTUH53M",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E08",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKIOGr0qnlRhoxfRvaXu7rdR8u-LOauOB7vlMrkbvL0DGdetqy7rekuEWiIsg_HauvmkXqoZrmZagaA0ScgquAeQ%26signature%3Ddo2F5Cl4h6TSSANSIejOpTMDAocauaf_Zv3QmTUH53M",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E09",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKIOGr0qnlRhoxfRvaXu7rdR8u-LOauOB7vlMrkbvL0DGdetqy7rekuEWiIsg_HauvmkXqoZrmZagaA0ScgquAeQ%26signature%3Ddo2F5Cl4h6TSSANSIejOpTMDAocauaf_Zv3QmTUH53M",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
+          "downloadUrl": "",
+          "direct": true
+        },
+        {
+          "title": "S01E10",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKE8J489rxkp0K2YZnDkf5V4BxAz9h0H_uJUaC4FIycWhNc_QJ_mJoL5KphyLG37gH1IHg3wSHgtigYgJzdsnnqk%26signature%3DOvK7evEJyAfPMLGlDXw9Kc9ei9JvUVGP6bWIA-EshOU",
           "downloadUrl": "",
           "direct": true
         }
@@ -163742,62 +163748,68 @@
       ]
     },
     "03e7a0b1-c351-492f-b7dd-c31bf7fa02c7": {
-      "at": "2026-12-29T12:19:28.420Z",
-      "badge": "S1 EP9",
+      "at": "2026-12-30T08:36:13.843Z",
+      "badge": "S1 EP10",
       "type": "tv",
       "singleSeason": true,
       "entries": [
         {
           "title": "S01E01",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_c81500e449344380bc89273f9737d25b/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ27gwU6LpUpJVM09aYvJyX65idUqIddU71tf-Bdmn6dmAXE2ky_CY14C_ORKDjYLxrPrqePkXZDdyLEakma9J2g%26signature%3Dz9J7qhZMH-EnNmIcmCg2N0ZdJmN8L3_4sl1zDPEBkzU",
-          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_c81500e449344380bc89273f9737d25b/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9jODE1MDBlNDQ5MzQ0MzgwYmM4OTI3M2Y5NzM3ZDI1Yi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktleSB0byB0aGUgUGhvZW5peCBIZWFydCAtIFMwMUUwMS5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NjMzMTU1LCJqdGkiOiIxZTU1YjM2OC1mN2ZmLTQ1NWEtYTM1Yi1kYTliY2Y0ZTRiYjkiLCJpYXQiOjE3OTg1NDY3NTUsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.pntBwqOo-gMLdDtUACLygL3tObMHoKOS5PqT8OmTxL4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_c81500e449344380bc89273f9737d25b/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ9jQhiA0zoQ2qgCI8tzkjxekkcoUkbR4cOkxUQtX7VDSxBisK6vlXFRqcWJPr_GOOql2A0sld7nPvPLt6tjE_dc%26signature%3Dt509X0v8IAWT6GFE78dn_esNAk2H0ac51IE32Ux6-rE",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_c81500e449344380bc89273f9737d25b/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9jODE1MDBlNDQ5MzQ0MzgwYmM4OTI3M2Y5NzM3ZDI1Yi80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktleSB0byB0aGUgUGhvZW5peCBIZWFydCAtIFMwMUUwMS5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NzA2MTYxLCJqdGkiOiI4ZGQ0YzIwYy0yMzdkLTQzNDItYWQ2ZC04NTc1ZTNiZDMwOTUiLCJpYXQiOjE3OTg2MTk3NjEsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.9yAkUcAWlvj0lHitwhTaDx93EfQ_N3INF8zIdjSKKag",
           "direct": true
         },
         {
           "title": "S01E02",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b0c8230159e643599767b8bf4be75fbc/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ27gwU6LpUpJVM09aYvJyX65idUqIddU71tf-Bdmn6dmAXE2ky_CY14C_ORKDjYLxrPrqePkXZDdyLEakma9J2g%26signature%3Dz9J7qhZMH-EnNmIcmCg2N0ZdJmN8L3_4sl1zDPEBkzU",
-          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b0c8230159e643599767b8bf4be75fbc/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iMGM4MjMwMTU5ZTY0MzU5OTc2N2I4YmY0YmU3NWZiYy80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktleSB0byB0aGUgUGhvZW5peCBIZWFydCAtIFMwMUUwMi5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NjMzMTU2LCJqdGkiOiJjYWVhMWJhNC01Y2U1LTQ5NmUtODBkNy1mNDUzMWQ2NDFiYzYiLCJpYXQiOjE3OTg1NDY3NTYsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.RJwlKtZ9P7gdiDALHvHMCkXAFovdarB9_bpsjishC_w",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b0c8230159e643599767b8bf4be75fbc/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ9jQhiA0zoQ2qgCI8tzkjxekkcoUkbR4cOkxUQtX7VDSxBisK6vlXFRqcWJPr_GOOql2A0sld7nPvPLt6tjE_dc%26signature%3Dt509X0v8IAWT6GFE78dn_esNAk2H0ac51IE32Ux6-rE",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b0c8230159e643599767b8bf4be75fbc/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iMGM4MjMwMTU5ZTY0MzU5OTc2N2I4YmY0YmU3NWZiYy80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktleSB0byB0aGUgUGhvZW5peCBIZWFydCAtIFMwMUUwMi5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NzA2MTYxLCJqdGkiOiI1MGM5OGUzOC1iNDQ3LTQ4ZmItODhhMC0xNzg1OTQ2MWZhYTMiLCJpYXQiOjE3OTg2MTk3NjEsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.RdrVZXGqw1PlVNw8XvA5EacUirGKSb2gFdH8KDqhFjc",
           "direct": true
         },
         {
           "title": "S01E03",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_af4664d1a4814e84b6c9959fffc633b1/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ27gwU6LpUpJVM09aYvJyX65idUqIddU71tf-Bdmn6dmAXE2ky_CY14C_ORKDjYLxrPrqePkXZDdyLEakma9J2g%26signature%3Dz9J7qhZMH-EnNmIcmCg2N0ZdJmN8L3_4sl1zDPEBkzU",
-          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_af4664d1a4814e84b6c9959fffc633b1/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9hZjQ2NjRkMWE0ODE0ZTg0YjZjOTk1OWZmZmM2MzNiMS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktleSB0byB0aGUgUGhvZW5peCBIZWFydCAtIFMwMUUwMy5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NjMzMTU3LCJqdGkiOiJiMWUzN2RjMC1jMDlkLTQyYzYtYjAxMS1kODZlMzQ4NTUwOTQiLCJpYXQiOjE3OTg1NDY3NTcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.BIKtZeJt3nHAatrove-MLp53a2U4oLI7IUJTfeuHqWs",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_af4664d1a4814e84b6c9959fffc633b1/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ9jQhiA0zoQ2qgCI8tzkjxekkcoUkbR4cOkxUQtX7VDSxBisK6vlXFRqcWJPr_GOOql2A0sld7nPvPLt6tjE_dc%26signature%3Dt509X0v8IAWT6GFE78dn_esNAk2H0ac51IE32Ux6-rE",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_af4664d1a4814e84b6c9959fffc633b1/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9hZjQ2NjRkMWE0ODE0ZTg0YjZjOTk1OWZmZmM2MzNiMS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktleSB0byB0aGUgUGhvZW5peCBIZWFydCAtIFMwMUUwMy5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NzA2MTYyLCJqdGkiOiIzMTg5OTJlOS1jYjk2LTQ3NmEtODdhNi00ODM2ZDc5NzI0ZjMiLCJpYXQiOjE3OTg2MTk3NjIsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.au-CcVGoGyRLTNwhVFauZV6A80hViVO-ZKQZGFNelXs",
           "direct": true
         },
         {
           "title": "S01E04",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKLkSA0vFy9NsAUX1QAJXRYlFw3-BW_pT-YPNRb-EF2u0dxIF67BSj5O1lwndh9hYR1l2cLZw5zAuo-jMrKJEkZ8%26signature%3DogZ3stfusEZWl7LXSPYmcsR2zNn04W6lFzjhwLCX0S4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E05",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKLkSA0vFy9NsAUX1QAJXRYlFw3-BW_pT-YPNRb-EF2u0dxIF67BSj5O1lwndh9hYR1l2cLZw5zAuo-jMrKJEkZ8%26signature%3DogZ3stfusEZWl7LXSPYmcsR2zNn04W6lFzjhwLCX0S4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E06",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKLkSA0vFy9NsAUX1QAJXRYlFw3-BW_pT-YPNRb-EF2u0dxIF67BSj5O1lwndh9hYR1l2cLZw5zAuo-jMrKJEkZ8%26signature%3DogZ3stfusEZWl7LXSPYmcsR2zNn04W6lFzjhwLCX0S4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E07",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKLkSA0vFy9NsAUX1QAJXRYlFw3-BW_pT-YPNRb-EF2u0dxIF67BSj5O1lwndh9hYR1l2cLZw5zAuo-jMrKJEkZ8%26signature%3DogZ3stfusEZWl7LXSPYmcsR2zNn04W6lFzjhwLCX0S4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E08",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKLkSA0vFy9NsAUX1QAJXRYlFw3-BW_pT-YPNRb-EF2u0dxIF67BSj5O1lwndh9hYR1l2cLZw5zAuo-jMrKJEkZ8%26signature%3DogZ3stfusEZWl7LXSPYmcsR2zNn04W6lFzjhwLCX0S4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
           "downloadUrl": "",
           "direct": true
         },
         {
           "title": "S01E09",
-          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKLkSA0vFy9NsAUX1QAJXRYlFw3-BW_pT-YPNRb-EF2u0dxIF67BSj5O1lwndh9hYR1l2cLZw5zAuo-jMrKJEkZ8%26signature%3DogZ3stfusEZWl7LXSPYmcsR2zNn04W6lFzjhwLCX0S4",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
+          "downloadUrl": "",
+          "direct": true
+        },
+        {
+          "title": "S01E10",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_574aa761de3a4cbe82c6a484434e93a4/,720p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePFF5lnnsFBpoeLZtIGDQVgkngyCACiXTYTAYj1uCG0eQnMzo3owusJ1d7M-cB2lLpmOcoTWkCGXg_ODqZmTOET6WRseLO-U1DSBPcidgjdNNy2eRW19BncNCq8n5Ii04yuGljUcF8lsm8cXfqVt7L1I6CGIKo7-3OeCHGy8beu0m1aNjC0YnBrWCTm0veR5VKKh9llQ85tZI4-LkAmc81Cs4t6IvImk7XULHWC33M6CFmd1MNGjp8eGycVTBnQilVg7XwvkHFRdUjySnnMLQm7A%26signature%3DCIh_5EGUhFKGt5FhSTuoERbBX4uBHQ9BoOu3fy1ZDK8",
           "downloadUrl": "",
           "direct": true
         }
@@ -163844,9 +163856,51 @@
           "direct": true
         }
       ]
+    },
+    "643e6cfe-1295-44a7-92c2-25c23ae7e3c2": {
+      "at": "2026-12-30T08:36:06.480Z",
+      "badge": "02:51:09",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "Krrish",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b3fe1749ffc14308a256f5e2bb7088a1/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ8QJRGcucF-XG8zAYplShGw6fq1A1pTwO3ZocfvICG-o0W0N0_Q94hHrVVFZyz7y-5YMe-BBWTZ1Dew9ve3pUQk%26signature%3DpOsdCOD8lhi9LQN3H2I98AVjGgfYfRvP3XYF1--KQhA",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b3fe1749ffc14308a256f5e2bb7088a1/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iM2ZlMTc0OWZmYzE0MzA4YTI1NmY1ZTJiYjcwODhhMS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IktycmlzaC5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NzA2MTU2LCJqdGkiOiIwMjE0NTAwMS04OWI5LTQzOTMtYTE2My1hY2YyY2EzNDI2NzIiLCJpYXQiOjE3OTg2MTk3NTYsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.GYq4mdMr4JY8rOIJm17zVqsBYBHK8Xm-NGVL46EQgGY",
+          "direct": true
+        }
+      ]
+    },
+    "464ff97a-6af9-479c-975a-f43fa5737323": {
+      "at": "2026-12-30T08:36:08.067Z",
+      "badge": "01:19:16",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "Mr. Nice Guy",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_329b716544904b9382fcfca74df290a5/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ-MCj5Fkjzp9l9glTYXo6WbWvU7E5suSleBbDG-F53y6VQALuALrDHX8rp-pAcV2VlPfoK4n_o7U0guWeyhKpb4%26signature%3D69_ej0J2aiSlV0DikkJDIxvIViOpiMD98mFWbyOqpPE",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_329b716544904b9382fcfca74df290a5/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl8zMjliNzE2NTQ0OTA0YjkzODJmY2ZjYTc0ZGYyOTBhNS80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Ik1yLiBOaWNlIEd1eS5tcDQiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJyZWQiOiJodHRwczovL3d3dy5yZWJhbW92aWUuY29tIiwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk4NzA2MTU3LCJqdGkiOiJhODY2YzJiZC1kMjFiLTQ0MGQtYTdiMS1lNDU3MmI1Y2M1MzAiLCJpYXQiOjE3OTg2MTk3NTcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.Ff1QDChL7pFJkkQsk_SqLAEyt8mYWl59BLaOWpfB_p0",
+          "direct": true
+        }
+      ]
+    },
+    "49c3531b-6f09-43d0-8946-2aed8c5ae5d3": {
+      "at": "2026-12-30T08:36:09.515Z",
+      "badge": "01:24:46",
+      "type": "movie",
+      "singleSeason": true,
+      "entries": [
+        {
+          "title": "Dragonball Evolution",
+          "watchUrl": "https://cdn-video.rebamovie.com/d7f9fb_b8b3b2f7976f469690913f13e595982d/,480p,/mp4/file.mp4.urlset/manifest.mpd?token=PPP9SlH3W61ZQhiPD8AePCUMhQc87n7SSNtvv_zRAQlaBT6nW0dHab5mID9rV7SPRQaF-kVDjkwVQuiu-M2N2JjAdX_cLHxJMog6ARDm4Z4vpq1ACli5qcBidycJKpD41LiOW_qsaJ7bOexE2wasT2lRQDVT-lVkLPGdmK-ntMuWmzaT1MUXPgwjyg6bj3lNHI3yoW-1LIHkOtNEVWtZQ91y1aZgLkgSQo49s3Xdii1GJwBM4FEapSUeaH-y-Go4nojY67VIYTObxr9KYOfOFAEV2kGVwpLcf-rj13MpBkM%26signature%3DfAshXklNHKoFdwA7EmnM5iUXzfGuJFzg8l0-SY3zdFg",
+          "downloadUrl": "https://download-video.wixmp.com/video/d7f9fb_b8b3b2f7976f469690913f13e595982d/480p/mp4/file.mp4?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3ZpZGVvL2Q3ZjlmYl9iOGIzYjJmNzk3NmY0Njk2OTA5MTNmMTNlNTk1OTgyZC80ODBwL21wNC9maWxlLm1wNCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkRyYWdvbmJhbGwgRXZvbHV0aW9uLm1wNCIsInR5cGUiOiJhdHRhY2htZW50In0sInJlZCI6Imh0dHBzOi8vd3d3LnJlYmFtb3ZpZS5jb20iLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTg3MDYxNTksImp0aSI6ImFmOTI4MjVhLWRiMmEtNDYzNC04ODg0LTQwOWQ2MTI4N2Y0YiIsImlhdCI6MTc5ODYxOTc1OSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.1PeO9vX3zHeosVn_szyPyv-xCD4Gb5CYbJbYzXTQH_M",
+          "direct": true
+        }
+      ]
     }
   },
-  "lastRunAt": "2026-12-29T14:20:36.229Z",
+  "lastRunAt": "2026-12-30T08:43:44.042Z",
   "lastFullScanAt": null,
   "failed": {},
   "pendingWrites": []
