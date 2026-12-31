@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T06:31:25.013Z",
+  "updatedAt": "2026-12-31T19:54:23.169Z",
   "signals": {
     "https://www.rebamovie.com/movie/bda7752b-1d85-4b11-abf7-8eb6f283da02": {
       "hot": 9.9,
@@ -14,12 +14,10 @@
     },
     "https://www.rebamovie.com/movie/6bbeed3a-8933-42f7-91ed-a492f807f095": {
       "hot": 10,
-      "points": 24.8,
+      "points": 19.2,
       "sources": [
         "reba-trending#1",
         "reba-trending#3",
-        "reba-new#7",
-        "reba-new#9",
         "reba-popular#8"
       ],
       "show": "ghost soldier",
@@ -55,11 +53,11 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/321f40c5-5b92-4e71-ac61-729afb8301fc": {
-      "hot": 9.2,
-      "points": 9.2,
+      "hot": 8.9,
+      "points": 6.5,
       "sources": [
         "reba-trending#6",
-        "reba-new#6"
+        "reba-new#9"
       ],
       "show": "nocturne",
       "match": "narrator"
@@ -85,66 +83,57 @@
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/6cd52527-10d4-4254-ad82-c7ef33c3c538": {
-      "hot": 9.6,
-      "points": 10,
-      "sources": [
-        "reba-new#0"
-      ],
-      "show": "whalefall",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
       "hot": 9.2,
       "points": 9.1,
       "sources": [
         "reba-new#1"
       ],
-      "show": "shadow punisher",
+      "show": "whalefall",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/643e6cfe-1295-44a7-92c2-25c23ae7e3c2": {
-      "hot": 8.8,
-      "points": 8.2,
-      "sources": [
-        "reba-new#2"
-      ],
-      "show": "krrish",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/464ff97a-6af9-479c-975a-f43fa5737323": {
-      "hot": 8.4,
-      "points": 7.3,
-      "sources": [
-        "reba-new#3"
-      ],
-      "show": "mr nice guy",
-      "match": "narrator"
-    },
-    "https://www.rebamovie.com/movie/03e7a0b1-c351-492f-b7dd-c31bf7fa02c7": {
+    "https://www.rebamovie.com/movie/59697f5a-a7ad-4426-a8f3-15efba927ee9": {
       "hot": 8,
       "points": 6.4,
       "sources": [
         "reba-new#4"
       ],
-      "show": "key to the phoenix heart",
+      "show": "shadow punisher",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/dd48c914-c5d9-40a0-9e24-07be36d0717e": {
+    "https://www.rebamovie.com/movie/643e6cfe-1295-44a7-92c2-25c23ae7e3c2": {
       "hot": 7.6,
       "points": 5.5,
       "sources": [
         "reba-new#5"
       ],
-      "show": "the big 4",
+      "show": "krrish",
       "match": "narrator"
     },
-    "https://www.rebamovie.com/movie/e08ac0a9-7f9a-433f-8633-178f84823df0": {
+    "https://www.rebamovie.com/movie/464ff97a-6af9-479c-975a-f43fa5737323": {
+      "hot": 7.2,
+      "points": 4.6,
+      "sources": [
+        "reba-new#6"
+      ],
+      "show": "mr nice guy",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/03e7a0b1-c351-492f-b7dd-c31bf7fa02c7": {
+      "hot": 6.8,
+      "points": 3.7,
+      "sources": [
+        "reba-new#7"
+      ],
+      "show": "key to the phoenix heart",
+      "match": "narrator"
+    },
+    "https://www.rebamovie.com/movie/dd48c914-c5d9-40a0-9e24-07be36d0717e": {
       "hot": 6.4,
       "points": 2.8,
       "sources": [
         "reba-new#8"
       ],
-      "show": "blossom in darkness",
+      "show": "the big 4",
       "match": "narrator"
     },
     "https://www.rebamovie.com/movie/29ea14b8-c7c8-4e8b-a442-f63ece66ee9c": {
